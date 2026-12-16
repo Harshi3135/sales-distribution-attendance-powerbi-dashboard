@@ -10,22 +10,22 @@ An interactive 4-page Power BI dashboard that tracks **attendance, punctuality a
 
 ### 1. Executive Overview
 <p align="center">
-  <img src="images/Overview.png" alt="Executive Overview" width="95%">
+  <img src="Overview.png" alt="Executive Overview" width="95%">
 </p>
 
 ### 2. Attendance Analysis
 <p align="center">
-  <img src="images/Attendance.png" alt="Attendance Analysis" width="95%">
+  <img src="Attendance.png" alt="Attendance Analysis" width="95%">
 </p>
 
 ### 3. Punctuality
 <p align="center">
-  <img src="images/Punctuality.png" alt="Punctuality" width="95%">
+  <img src="Punctuality.png" alt="Punctuality" width="95%">
 </p>
 
 ### 4. Comp-Off Tracker
 <p align="center">
-  <img src="images/Comp-Off.png" alt="Comp-Off Tracker" width="95%">
+  <img src="Comp-Off.png" alt="Comp-Off Tracker" width="95%">
 </p>
 
 ---
@@ -200,19 +200,15 @@ RETURN
 ```
 .
 ├── Sales_Distribution_Attendance_Dashboard.pbix
-├── data/
-│   ├── Sales_Distribution_Attendance_Tracker.xlsx
-│   ├── Sales_Distribution_Late_Attendance_Tracker.xlsx
-│   └── Sales_Distribution_Comp_Off_Tracker.xlsx
-├── images/
-│   ├── Overview.png
-│   ├── Attendance.png
-│   ├── Punctuality.png
-│   └── Comp-Off.png
+├── Sales_Distribution_Attendance_Tracker.xlsx
+├── Sales_Distribution_Late_Attendance_Tracker.xlsx
+├── Sales_Distribution_Comp_Off_Tracker.xlsx
+├── Overview.png
+├── Attendance.png
+├── Punctuality.png
+├── Comp-Off.png
 └── README.md
 ```
-
-> If you move the Excel files into `data/`, update the data source paths as described in **How to Run**.
 
 ---
 
