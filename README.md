@@ -1,4 +1,3 @@
-# sales-distribution-attendance-powerbi-dashboard
 # Sales & Distribution Attendance Dashboard (Power BI)
 
 An interactive 4-page Power BI dashboard that tracks **attendance, punctuality and comp-off usage** for a Sales and Distribution team. It is built from three Excel trackers laid out like real-world HR sheets (wide, one column per day), which Power Query unpivots into a clean star schema.
@@ -10,16 +9,24 @@ An interactive 4-page Power BI dashboard that tracks **attendance, punctuality a
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](images/Overview.png)
+<p align="center">
+  <img src="images/Overview.png" alt="Executive Overview" width="95%">
+</p>
 
 ### 2. Attendance Analysis
-![Attendance Analysis](images/Attendance.png)
+<p align="center">
+  <img src="images/Attendance.png" alt="Attendance Analysis" width="95%">
+</p>
 
 ### 3. Punctuality
-![Punctuality](images/Punctuality.png)
+<p align="center">
+  <img src="images/Punctuality.png" alt="Punctuality" width="95%">
+</p>
 
 ### 4. Comp-Off Tracker
-![Comp-Off Tracker](images/Comp-Off.png)
+<p align="center">
+  <img src="images/Comp-Off.png" alt="Comp-Off Tracker" width="95%">
+</p>
 
 ---
 
